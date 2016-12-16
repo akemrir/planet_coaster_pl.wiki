@@ -3,4 +3,4 @@
 | Grupa | Stan |
 | --- | --- |
 | TODO | TODO |
-| git diff | Show file differences that haven’t been staged |
+| TODO | TODO |
